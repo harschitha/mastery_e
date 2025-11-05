@@ -5,7 +5,7 @@ int calculate_result(struct Reader *reader) {
     struct Token *head = NULL;
     // create a linkedlist based stack of tokens.
     // pop when a operator is encountered and add the result to the stack
-    while (reader->token != NULL) {
+    while ( reader->token != NULL) {
         reader->token->next = head;
         head = reader->token;
         if (head->tok_type != TOK_NUM) {
@@ -51,11 +51,16 @@ int calculate_result(struct Reader *reader) {
             new_token->tok_type = TOK_NUM;
             free(val_a);
             free(val_b);
-            free(op);
             free(head);
-            head = new_token;
+
+           head = new_token;
+
         }
+
+
         advance(reader);
+
+
     }
     if (head != NULL && !head->next) {
         return head->val;

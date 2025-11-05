@@ -1,0 +1,500 @@
+  108  make check
+  109  make
+  110  make check
+  111  make
+  112  make check
+  113  ./mini_ci_references testcases/err_ops2.s
+  114  ./mini_ci_reference testcases/err_ops2.s
+  115  ./mini_ci testcases/err_ops2.s
+  116  gdb mini_ci
+  117  make 
+  118  make clean
+  119  make debug
+  120  gdb mini_ci
+  121  make
+  122  make check
+  123  gdb mini_ci
+  124  make clean
+  125  make debug
+  126  gdb mini_ci
+  127  make
+  128  make check
+  129  show commands
+  130  install-mh
+  131  show commands
+  132  show commands
+  133  cat ~/.gdb_history
+  134  cat ~/.gdb_history
+  135  history
+  136  cat ~/.gdbinit
+  137  gdb mini_ci
+  138  cat ~/.gdbinit
+  139  gdb ./mini_ci
+  140  cat ~/.gdbinit
+  141  history > shell_logs
+  142  git add .
+  143  git commit-m "hi"
+  144  git commit -m "hi"
+  145  git push
+  146  ../
+  147  cd ../
+  148  rm -r mastery-version-a
+  149  cd ~
+  150  git clone git@github.com:harschitha/mastery-b.git
+  151  make 
+  152  make doc
+  153  make 
+  154  make doc
+  155  make doc
+  156  ls
+  157  make happy
+  158  make
+  159  make doc
+  160  make
+  161  make doc
+  162  make 
+  163  make doc
+  164  make check
+  165  make dopey
+  166  make clean
+  167  make happy
+  168  make grumpy
+  169  chmod +x
+  170  chmod +x trie_ref
+  171  chmod +x ./trie_ref
+  172  make grumpy
+  173  rm -rf mastery-b
+  174  cd ..
+  175  rm -rf mastery-b
+  176  git clone git@github.com:jack-g-h/shared-repo-version-b-harschitha.git
+  177  touch ~/.gdbinit
+  178  echo "set history save on" > ~/.gdbinit
+  179  cat ~/.gdbinit 
+  180  cd shared-repo-version-b-harschitha
+  181  make debug
+  182  make check
+  183  gdb mini_ci
+  184  make clean
+  185  make debug
+  186  make check
+  187  gdb mini_ci
+  188  make check
+  189  make
+  190  make clean
+  191  make debug
+  192  make check
+  193  gdb mini_ci
+  194  make 
+  195  make clean
+  196  make check
+  197  gdb mini_ci
+  198  make 
+  199  make check
+  200  gdb mini_ci
+  201  make check
+  202  gdb mini_ci
+  203  make
+  204  make check
+  205  make clean
+  206  make debug
+  207  gdb mini_ci
+  208  make 
+  209  make check
+  210  make
+  211  make check
+  212  make
+  213  make check
+  214  make
+  215  make check
+  216  gdb mini_ci
+  217  make
+  218  make check
+  219  make
+  220  make check
+  221  gdb mini_ci
+  222  make clean
+  223  make debug
+  224  gdb mini_ci
+  225  make
+  226  make
+  227  make check
+  228  make check
+  229  make check
+  230  make check
+  231  history > shell_logs.txt
+  232  cat shell_logs.txt
+  233  show commands > gdb_logs.txt
+  234  gdb 
+  235  show commands > gdb_logs.txt
+  236  q
+  237  git add .
+  238  git commit -m "message"
+  239  git push
+  240  make check
+  241  clear
+  242  cd ..
+  243  rm -rf shared-repo-version-b-harschitha/
+  244  cd ~/demo/mastery-version-a
+  245  code .
+  246  make mini_ci
+  247  make tests
+  248  make debug
+  249  make tests
+  250  make
+  251  make check
+  252  ./mini_ci testcases/basic_add.s
+  253  ./mini_ci_reference  testcases/basic_add.s
+  254  chmod u+x mini_ci_reference
+  255  ./mini_ci_reference  testcases/basic_add.s
+  256  make check
+  257  ./mini_ci_reference  testcases/err_ops.s
+  258  ./mini_ci  testcases/err_ops.s
+  259  make debug
+  260  gdb mini_ci
+  261  make debug
+  262  gdb mini_ci
+  263  make clean
+  264  make CFLAGS=-g
+  265  gdb mini_ci
+  266  make check
+  267  ./mini_ci  testcases/err_ops2.s
+  268  ./mini_ci_reference  testcases/err_ops2.s
+  269  make clean
+  270  make CFLAGS=-g
+  271  make debug
+  272  gdb mini_ci
+  273  make mini_ci
+  274  make check
+  275  ./mini_ci testcases/multi_op_err.s
+  276  ./mini_ci_reference testcases/multi_op_err.s
+  277  make clean
+  278  make CFLAGS=-g
+  279  make debug
+  280  gdb mini_ci
+  281  make mini_ci
+  282  make check
+  283  gdb -ex "show commands" -ex "quit"
+  284  quit
+  285  gdb -ex "show commands" -ex "quit"
+  286  gdb -ex "show commands" -ex "quit" > gdb_logs.txt
+  287  cat gdb_logs.txt
+  288  gdb show commands
+  289  show commands gdb_logs.txt
+  290  history > gdb_logs.txt
+  291  cat history
+  292  git add .
+  293  git commit -m "hey"
+  294  git push
+  295  ..
+  296  ../
+  297  cd ..
+  298  rm -rf mastery_a
+  299  touch ~/.gdbinit
+  300  ls -a
+  301  echo "set history save on" > ~/.gdbint
+  302  cat ~/.gdbinit
+  303  ssh -keygen -t ed25519
+  304  ssh-keygen -t ed25519
+  305  y
+  306  ssh-keygen -t ed25519
+  307  cat  /u/harschi/.ssh/id_ed25519.pub
+  308  git clone git@github.com:harschitha/mastery_a.git
+  309  cd mastery_a
+  310  ls
+  311  git clone git@github.com:harschitha/mastery_alpha.git
+  312  touch ~/.gdb_init
+  313  echo "set history save on" > ~/.gdb_init
+  314  cat ~/.gdb_init
+  315  make second_trie
+  316  make bin/second_trie
+  317  cd mastery_alpha
+  318  make bin/second_trie
+  319  mke stitch
+  320  make stitch
+  321  make check
+  322  make nani
+  323  chmod u+x ./trie_ref
+  324  make nani
+  325  bin/second_trie -w no-find.in
+  326  bin/second_trie -w testcases/no-find.in
+  327  make CFLAGS=-g
+  328  make lilo
+  329  gdb second_trie
+  330  gdb bin/second_trie
+  331  make debug
+  332  make lilo
+  333  gdb bin/second_trie
+  334  make lilo
+  335  make CFLAGS="-g -DDEBUG" lilo
+  336  gdb bin/second_trie
+  337  make CFLAGS="-g -DDEBUG" lilo
+  338  gdb bin/second_trie
+  339  make cobra
+  340  make CFLAGS="-g -DDEBUG" lilo
+  341  gdb bin/second_trie
+  342  make nani
+  343  make nani
+  344  make nani
+  345  make cobra
+  346  cd mastery_a
+  347  cd mastery_alpha
+  348  make cobra
+  349  make lilo
+  350  gdb bin/second_trie
+  351  gdb bin/second_trie
+  352  make cobra
+  353  make lilo
+  354  gdb bin/second_trie
+  355  make nani
+  356  make stitch
+  357  make nani
+  358  history > shell_logs.txt
+  359  cat shell_logs.txt
+  360  git add .
+  361  git push
+  362  git commit "hey"
+  363  git add
+  364  git add .
+  365  git commit -m "hih"
+  366  git push
+  367  cd ..
+  368  rm -rf mastery_alpha
+  369  touch ~/.gdbinit
+  370  echo 'set history save on' > ~/.gdbinit
+  371  cat ~/.gdbinit
+  372  git clone git@github.com:harschitha/mastery_b.git
+  373  make 
+  374  make mini_ci
+  375  cd mastery_b
+  376  make 
+  377  make mini_ci
+  378  make debug
+  379  make check
+  380  chmod u+x mini_ci_reference
+  381  make 
+  382  make check
+  383  ./mini_ci testcases/basic_add.s
+  384  make debug
+  385  gdb mini_ci
+  386  make clean
+  387  make debug
+  388  gdb mini_ci
+  389  make
+  390  make check
+  391  make clean
+  392  make debug
+  393  gdb mini_ci
+  394  make
+  395  make clean
+  396  make debug
+  397  gdb mini_ci
+  398  make
+  399  make clean
+  400  make debug
+  401  gdb mini_ci
+  402  make
+  403  make check
+  404  make clean
+  405  make debug
+  406  gdb mini_ci
+  407  make
+  408  make check
+  409  make
+  410  make check
+  411  make
+  412  make check
+  413  ./mini_ci testcases/basic_sub.s
+  414  make clean
+  415  make debug
+  416  gdb mini_ci
+  417  make
+  418  ./mini_ci testcases/basic_add.s
+  419  q
+  420  make
+  421  make check
+  422  make
+  423  make check
+  424  make
+  425  make check
+  426  ./mini_ci testcases/multi_op_err2.s
+  427  ./mini_ci_reference testcases/multi_op_err2.s
+  428  make clean
+  429  make debug
+  430  gdb mini_ci
+  431  make
+  432  make check
+  433  history > shell_logs.txt
+  434  gdb
+  435  touch gdb_logs.txt
+  436  git add .
+  437  git commit -m "LOL"
+  438  git push
+  439  rm -rf mastery_b
+  440  cd ..
+  441  rm -rf mastery_b
+  442  git clone git@github.com:harschitha/mastery_beta.git
+  443  cd mastery_beta
+  444  make tamatoa
+  445  chmod u+x ./trie_ref
+  446  make moana
+  447  make tamatoa
+  448  bin/second_trie -f testcases/dinosaur.in
+  449  bin/second_trie -f testcases/dinosaurs.in
+  450  bin/second_trie_ref -f testcases/dinosaurs.in
+  451  trie_ref -f testcases/dinosaurs.in
+  452  make nalo
+  453  make maui
+  454  gdb bin/second_trie
+  455  make moana
+  456  make tamatoa
+  457  make moana
+  458  make tamatoa
+  459  history > shell_logs.txt
+  460  git add .
+  461  git commit -m "MOANA MAKE WAYYY, MAKE WAYY!"
+  462  git push
+  463  cd ..
+  464  rm -rf mastery_beta
+  465  touch ~/.gdbinit
+  466  echo 'set history save on' > ~/.gdbinit
+  467  cat ~./gdbinit
+  468  cat ~/.gdbinit
+  469  git clone git@github.com:harschitha/mastery_c.git
+  470  make 
+  471  make mini_ci
+  472  make check
+  473  cd mastery_b
+  474  cd mastery_c
+  475  make check
+  476  make mini_ci
+  477  make check
+  478  chmod u+x mini_ci_reference
+  479  make 
+  480  make check
+  481  make check
+  482  mini_ci testcases/basic_add.s
+  483  make
+  484  make check
+  485  mini_ci testcases/basic_add.s
+  486  gdb mini_ci
+  487  make clean
+  488  make debug
+  489  gdb mini_ci
+  490  make
+  491  make check
+  492  history > shell_logs.txt
+  493  gdb
+  494  touch gdb_logs.txt
+  495  git add .
+  496  git commit -m "LOLOL"
+  497  git push
+  498  cd ..
+  499  rm -rf mastery_c
+  500  git clone git@github.com:harschitha/mastery_e.git
+  501  make clean
+  502  cd mastery_e
+  503  make clean
+  504  make
+  505  make mini_ci
+  506  make chck
+  507  make check
+  508  chmod u+x mini_ci_reference
+  509  make 
+  510  make check
+  511  mini_ci testcases/basic_add.s
+  512  mini_ci_reference testcases/basic_add.s
+  513  make clean
+  514  make debug
+  515  gdb mini_ci
+  516  make
+  517  make check
+  518* 
+  519  mini_ci testcases/basic_add.s
+  520  gdb mini_ci
+  521  make clean
+  522  make debug
+  523  gdb mini_ci
+  524  make
+  525* 
+  526  make debug
+  527  make clean
+  528  make debug
+  529  gdb mini_ci
+  530  make
+  531  make check
+  532  make
+  533  make check
+  534  make
+  535  make
+  536  make check
+  537  make mini_ci
+  538  ./mini_ci testcases/basic_add.s
+  539  make clean
+  540  make debug
+  541  gdb mini_ci
+  542  make check
+  543  make 
+  544  make check
+  545  make
+  546  make check
+  547  make
+  548  make check
+  549  make mini_ci
+  550  make debug
+  551  make clean
+  552  make debug
+  553  gdb mini_ci
+  554  make
+  555  make check
+  556  make check
+  557  make
+  558  make check
+  559  make
+  560  make check
+  561  make
+  562  make check
+  563  make 
+  564  make check
+  565  make
+  566  make check
+  567  make
+  568  make check
+  569  make 
+  570  make debug
+  571  make clean
+  572  make debug
+  573  gdb mini_ci
+  574  make
+  575  make check
+  576  make check
+  577  mini_ci testcases/basic_add.s
+  578  mini_ci_reference testcases/basic_add.s
+  579  make clean
+  580  make debug
+  581  gdb mini_ci
+  582  make 
+  583  make check
+  584  make check 
+  585  make debug
+  586  make
+  587  make all
+  588  make check
+  589  gdb mini_ci
+  590  make clean
+  591  make debug
+  592  gdb mini_ci
+  593  make
+  594  make check
+  595  make
+  596  make check
+  597  make
+  598  make check
+  599  make
+  600  make check
+  601  make
+  602  make check
+  603  make
+  604  make check
+  605  make mini_ci
+  606  make check
+  607  history > shell_logs.txt
